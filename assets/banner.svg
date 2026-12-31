@@ -23,7 +23,7 @@
   <circle cx="30" cy="24" r="7" fill="#ff5f56"/>
   <circle cx="54" cy="24" r="7" fill="#ffbd2e"/>
   <circle cx="78" cy="24" r="7" fill="#27c93f"/>
-  <text x="600" y="30" text-anchor="middle" class="dim" style="font-size:16px">josinaldo@rio-tinto: ~</text>
+  <text x="600" y="30" text-anchor="middle" class="dim" style="font-size:16px">~/josinaldojr</text>
 
   <g class="line l1">
     <text x="48" y="92" class="cmd"><tspan class="ok">❯</tspan> whoami</text>
